@@ -1,0 +1,15 @@
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ament_index/resource_index/package_run_dependencies/ros2_cpp_examples
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ament_index/resource_index/parent_prefix_path/ros2_cpp_examples
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/environment/ament_prefix_path.sh
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/environment/ament_prefix_path.dsv
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/environment/path.sh
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/environment/path.dsv
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/local_setup.bash
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/local_setup.sh
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/local_setup.zsh
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/local_setup.dsv
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/package.dsv
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ament_index/resource_index/packages/ros2_cpp_examples
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/cmake/ros2_cpp_examplesConfig.cmake
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/cmake/ros2_cpp_examplesConfig-version.cmake
+/home/clarissa/ros2course/src/install/ros2_cpp_examples/share/ros2_cpp_examples/package.xml

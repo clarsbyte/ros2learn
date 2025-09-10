@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name='ros2bot'>
+    <link name='world'/>
+    <link name='base_link'>
+        <visual> <!-- Render mesh wrt to base_link-->
+            <origin xyz='0 0 0' rpy='0 0 0'/> <!-- Relative to the base_link-->
+            <geometry>
+                <mesh filename='package://ros2_description/meshes/basement.STL' scale='0.01 0.01 0.01'/>
+            </geometry>
+        </visual>
+    </link>
+
+    <joint name='virtual_joint'>
+        <parent link='world'/>
+        <child link='base_link'/> <!-- Connect/attach the robot to the world -->
+        <origin xyz='0 0 0' rpy='0 0 0'/> <!-- World and base_link oriented the same way, and the origin of base_link same with origin of world -->
+    </joint>
+</robot>

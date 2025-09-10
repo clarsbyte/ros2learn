@@ -1,0 +1,75 @@
+[0.111s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'list', '-p', '--base-paths', '/home/clarissa/ros2course']
+[0.111s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='list', build_base='build', ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['/home/clarissa/ros2course'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], topological_order=False, names_only=False, paths_only=True, topological_graph=False, topological_graph_dot=False, topological_graph_density=False, topological_graph_legend=False, topological_graph_dot_cluster=False, topological_graph_dot_include_skipped=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x738a548533d0>, verb_extension=<colcon_package_information.verb.list.ListVerb object at 0x738a54852530>, main=<bound method ListVerb.main of <colcon_package_information.verb.list.ListVerb object at 0x738a54852530>>, mixin_verb=('list',))
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.229s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/clarissa/ros2course'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extension 'ros'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extensions ['cmake', 'python']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extension 'cmake'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extension 'python'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extensions ['python_setup_py']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course) by extension 'python_setup_py'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/build) by extensions ['ignore', 'ignore_ament_install']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/build) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/build) ignored
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/install) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/install) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/install) ignored
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/log) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/log) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/log) ignored
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extension 'ignore_ament_install'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extensions ['colcon_pkg']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extension 'colcon_pkg'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extensions ['colcon_meta']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extension 'colcon_meta'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extensions ['ros']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extension 'ros'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extensions ['cmake', 'python']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extension 'cmake'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extension 'python'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extensions ['python_setup_py']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src) by extension 'python_setup_py'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/build) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/build) ignored
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/install) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/install) ignored
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/log) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/log) ignored
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_cpp_examples) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_cpp_examples) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_cpp_examples) by extension 'ignore_ament_install'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_cpp_examples) by extensions ['colcon_pkg']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_cpp_examples) by extension 'colcon_pkg'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_cpp_examples) by extensions ['colcon_meta']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_cpp_examples) by extension 'colcon_meta'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_cpp_examples) by extensions ['ros']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_cpp_examples) by extension 'ros'
+[0.246s] DEBUG:colcon.colcon_core.package_identification:Package '/home/clarissa/ros2course/src/ros2_cpp_examples' with type 'ros.ament_cmake' and name 'ros2_cpp_examples'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_py_examples) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_py_examples) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_py_examples) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_py_examples) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_py_examples) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_py_examples) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_py_examples) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_py_examples) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/clarissa/ros2course/src/ros2_py_examples) by extension 'ros'
+[0.247s] DEBUG:colcon.colcon_core.package_identification:Package '/home/clarissa/ros2course/src/ros2_py_examples' with type 'ros.ament_python' and name 'ros2_py_examples'
+[0.247s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults

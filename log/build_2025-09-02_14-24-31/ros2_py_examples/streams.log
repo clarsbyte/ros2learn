@@ -1,0 +1,23 @@
+[0.396s] Invoking command in '/home/clarissa/ros2course/src/ros2_py_examples': PYTHONPATH=/home/clarissa/ros2course/build/ros2_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/clarissa/ros2course/install/ros2_py_examples/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros2_py_examples build --build-base /home/clarissa/ros2course/build/ros2_py_examples/build install --record /home/clarissa/ros2course/build/ros2_py_examples/install.log --single-version-externally-managed install_data
+[0.548s] running egg_info
+[0.548s] writing ../../build/ros2_py_examples/ros2_py_examples.egg-info/PKG-INFO
+[0.548s] writing dependency_links to ../../build/ros2_py_examples/ros2_py_examples.egg-info/dependency_links.txt
+[0.549s] writing entry points to ../../build/ros2_py_examples/ros2_py_examples.egg-info/entry_points.txt
+[0.549s] writing requirements to ../../build/ros2_py_examples/ros2_py_examples.egg-info/requires.txt
+[0.549s] writing top-level names to ../../build/ros2_py_examples/ros2_py_examples.egg-info/top_level.txt
+[0.549s] reading manifest file '../../build/ros2_py_examples/ros2_py_examples.egg-info/SOURCES.txt'
+[0.550s] writing manifest file '../../build/ros2_py_examples/ros2_py_examples.egg-info/SOURCES.txt'
+[0.550s] running build
+[0.550s] running build_py
+[0.550s] running install
+[0.550s] running install_lib
+[0.551s] running install_data
+[0.551s] running install_egg_info
+[0.552s] removing '/home/clarissa/ros2course/install/ros2_py_examples/lib/python3.10/site-packages/ros2_py_examples-0.0.0-py3.10.egg-info' (and everything under it)
+[0.552s] Copying ../../build/ros2_py_examples/ros2_py_examples.egg-info to /home/clarissa/ros2course/install/ros2_py_examples/lib/python3.10/site-packages/ros2_py_examples-0.0.0-py3.10.egg-info
+[0.552s] running install_scripts
+[0.566s] Installing simple_parameter script to /home/clarissa/ros2course/install/ros2_py_examples/lib/ros2_py_examples
+[0.566s] Installing simple_publisher script to /home/clarissa/ros2course/install/ros2_py_examples/lib/ros2_py_examples
+[0.566s] Installing simple_subscriber script to /home/clarissa/ros2course/install/ros2_py_examples/lib/ros2_py_examples
+[0.566s] writing list of installed files to '/home/clarissa/ros2course/build/ros2_py_examples/install.log'
+[0.580s] Invoked command in '/home/clarissa/ros2course/src/ros2_py_examples' returned '0': PYTHONPATH=/home/clarissa/ros2course/build/ros2_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/clarissa/ros2course/install/ros2_py_examples/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros2_py_examples build --build-base /home/clarissa/ros2course/build/ros2_py_examples/build install --record /home/clarissa/ros2course/build/ros2_py_examples/install.log --single-version-externally-managed install_data
